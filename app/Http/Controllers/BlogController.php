@@ -63,4 +63,8 @@ class BlogController extends Controller
         $blog->delete();
         return redirect()->route('dashboard')->with('success', 'Blog deleted successfully!');
     }
+     public function test(Blog $blog){
+
+     }
+
 }
